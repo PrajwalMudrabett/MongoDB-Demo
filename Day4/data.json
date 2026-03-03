@@ -1,0 +1,17 @@
+[
+  {
+    "id": 1,
+    "name": "Defender",
+    "price": 140
+  },
+  {
+    "id": 2,
+    "name": "G-Wagon",
+    "price": 250
+  },
+  {
+    "name": "Land Crruiser",
+    "price": 200,
+    "id": 1771926271376
+  }
+]

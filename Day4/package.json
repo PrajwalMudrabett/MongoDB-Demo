@@ -1,0 +1,22 @@
+{
+  "name": "day4",
+  "version": "1.0.0",
+  "description": "abcd",
+  "repository": {
+    "type": "git",
+    "url": "PrajwalMudrabett"
+  },
+  "license": "MIT ",
+  "author": "Praajwal Mudrabett",
+  "type": "commonjs",
+  "main": "Backend.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start":"node Backend.js",
+    "dev":"nodemon Backend.js"
+  },
+  "dependencies": {
+    "express": "^5.2.1",
+    "nodemon": "^3.1.14"
+  }
+}

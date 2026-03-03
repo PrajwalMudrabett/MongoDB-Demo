@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1771570602 source:d:\full_stack_training\day3\implementationtrie\implementtrie\main.cpp
+	<iostream>
+	<vector>
+	<string>
+
